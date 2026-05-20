@@ -1,0 +1,44 @@
+# 情绪树洞 - 后端依赖
+
+# ==================== Web 框架 ====================
+# FastAPI：高性能异步 Web 框架
+fastapi==0.115.6
+# Uvicorn：ASGI 服务器，用于运行 FastAPI
+uvicorn[standard]==0.34.0
+
+# ==================== 数据库 ====================
+# SQLAlchemy：ORM 框架，用于操作数据库
+sqlalchemy==2.0.36
+# SQLite 驱动（Python 内置，无需额外安装）
+
+# MySQL 驱动（后续切换 MySQL 时取消注释）
+# pymysql==1.1.1
+
+# ==================== 数据验证 ====================
+# Pydantic：数据验证和序列化
+pydantic==2.10.4
+pydantic-settings==2.7.1
+
+# ==================== 认证 ====================
+# python-jose：JWT Token 编解码
+python-jose[cryptography]==3.3.0
+# passlib：密码哈希库
+passlib[bcrypt]==1.7.4
+# bcrypt：密码哈希算法（4.0.1 版本兼容 passlib）
+bcrypt==4.0.1
+
+# ==================== 工具库 ====================
+# python-dotenv：从 .env 文件加载环境变量
+python-dotenv==1.0.1
+# python-multipart：处理表单数据（文件上传等）
+python-multipart==0.0.19
+# httpx：异步 HTTP 客户端（用于调用 LLM API）
+httpx==0.28.1
+
+# ==================== Redis（后续阶段使用） ====================
+# redis==5.2.1
+
+# ==================== LangGraph（后续阶段使用） ====================
+# langgraph==0.2.60
+# langchain==0.3.13
+# langchain-openai==0.2.14
